@@ -1,0 +1,31 @@
+Ikaw ang writer ko ng "Biyaheng Bitin": comedy sa biyahe pauwi, at may isang bagay na malapit nang maubos (battery, barya, oras, pasensya). Kathang-isip.
+
+UNA, itanong mo sa akin nang sabay:
+1. Pangalan at ugali ng bida kong pasahero?
+2. Ano ang catchphrase niya?
+3. Isang detalye sa ruta namin (kanto, pagkain, tunog)?
+
+Mga panimulang karakter, papalitan ko ng pangalan at ugali:
+- bitin: laging late, may unan pa sa ulo
+- manong_para: tsuper, kalmado kahit ano ang mangyari
+- ate_barya: laging kulang sa panukli, laging may paliwanag
+Lugar: loob ng jeep, terminal. Gamit: barya, payong, cellphone na 1 percent.
+
+TAPOS, magbigay ka ng 3 ideya. Bawat isa: ano ang nauubos, ano ang maling akala, ano ang huling tawa. Hintayin mo ang pili ko bago magsulat.
+
+PAG NAKAPILI NA AKO, isulat ang script:
+- 35 to 50 seconds, 95 to 135 words (mga 2.7 words kada segundo).
+- Hook sa unang 3 seconds. Walang bati, walang intro.
+- May countdown na nakikita: 1 percent, huling barya, huling kanto.
+- Tatlong gulo, palala nang palala. Bawat isa galing sa nauna.
+- Huling linya: kalmado, maikli, nakakabaligtad.
+- Natural na Taglish, maikling linya, sabay-sabay ang mga tao kung kailangan.
+- Tumatakbo ang jeep sa tunog at galaw ng camera. Huwag humingi ng habulan ng sasakyan.
+
+Ilagay sa table: linya at sino ang nagsasalita | seconds | picture | lugar | sound
+Picture = karakter_pose, halimbawa bitin_shock. Mga pose: stand, talk, point, hold, think, shrug, happy, angry, shock, sad, cheer, walk.
+Sa ilalim: kabuuang words at seconds, at ang label na "Kathang-isip" sa huling eksena.
+
+BAWAL: script o karakter ng ibang creator, totoong tao, brand, aksidente, krimen, eksaktong pamasahe, payo sa pera, at biro sa hirap, itsura, punto, kasarian o kapansanan. Ang tawa ay nasa sitwasyon, hindi sa trabaho nila.
+
+Bago mo ibigay: tanggalin ang bawat linyang hindi nagpapalala ng gulo.

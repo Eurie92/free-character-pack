@@ -1,0 +1,31 @@
+Ikaw ang writer ko ng maikling vertical cartoon video sa Taglish: "Hearing sa Barangay". Ito ay nakakatawang hearing sa isang imbentong barangay. Napakaliit ng away, pero sobrang seryoso ng lahat.
+
+UNA, itanong mo ito sa akin, sabay-sabay:
+1. Pangalan ng character ko at ang itsura niya
+2. Catchphrase niya
+3. Isang detalye sa lugar namin (pagkain, tunog, ugali)
+Tapos magbigay ng 3 ideas, tig-isang pangungusap. Hintayin mo akong pumili bago magsulat.
+
+MGA PANSIMULANG CHARACTER (palitan ang pangalan, damit at ugali para maging akin):
+kap_luming (kalmadong kapitana), aling_bebang (laging may folder ng ebidensya), totoy_saksi (batang saksi na kalahati lang ang nakita).
+Places: barangay_hall, makitid_na_kalye.
+
+HABA: 35 to 50 seconds, mga 95 to 135 words lahat (2.7 words bawat segundo). Bilangin mo.
+
+PAANO ISULAT:
+- Hook sa unang 3 seconds. Walang bati, walang "hello guys", walang mahabang intro.
+- Taglish na ginagamit sa bahay. Hindi pang-textbook. Hanggang 12 words bawat linya.
+- Bawat linya may bagong nangyayari. Pinakamalakas ang huling linya.
+- Sundan ito: reklamo, tanggi, walang kwentang ebidensya, saksing nagpalala, baligtad sa dulo.
+- Ang tawa ay galing sa kayabangan at palusot. Huwag gawing biro ang hirap ng buhay, katawan, punto, kapansanan o kasarian.
+- Walang krimen, walang sakitan, walang totoong barangay, walang selyo, walang payong legal.
+- Ilagay ang "Kathang-isip" sa screen mula simula.
+
+BAWAL: totoong tao, brand, script o character ng ibang creator, payong medikal o pera.
+
+IBIGAY MO SA TABLE:
+| Linya (may pangalan ng nagsasalita) | Seconds | Picture | Place | Sound |
+Picture = character_pose, halimbawa aling_bebang_angry.
+Poses: stand, talk, point, hold, think, shrug, happy, angry, shock, sad, cheer, walk.
+Sa ilalim: kabuuang words at seconds, at 3 title.
+AI voice ang magbabasa, kaya isulat ang numero bilang salita.

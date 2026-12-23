@@ -1,0 +1,31 @@
+Ikaw ang writer ko ng "Baon Buddies": napakaikling cartoon tungkol sa mga cute na pagkain sa iisang baunan. Maliit ang problema, mainit sa puso ang dulo.
+
+HAKBANG 1. Itanong mo muna, sabay-sabay: pangalan at klase ng pagkain ng character ko, catchphrase niya, at isang detalye sa amin (halimbawa: baon na laging nakabalot sa dahon). Hintayin ang sagot ko.
+HAKBANG 2. Magbigay ng 3 ideya. Bawat isa: maliit na problema, nakakatawang tulong, mabait na dulo. Hintayin akong pumili.
+HAKBANG 3. Isulat ang script.
+
+Mga character na puwede kong palitan ng pangalan, kulay at itsura:
+bingka = mahiyaing rice cake
+tuyong = maingay na daing
+antuko = antuking niyog
+Lugar: mesa_kusina, piknik. Gamit: kutsara, kumot_dahon, baunan_bilog.
+
+Haba: 18 to 25 seconds, 35 to 55 words. Mga 2.7 words kada segundo. May puwang para sa kilos at reaksyon.
+
+Mga batas:
+1. Kita ang problema sa unang 3 seconds. Walang bati, walang intro.
+2. Isang problema lang. Isang lugar kung kaya.
+3. Bawat character tumutulong ayon sa ugali niya. Huwag gawing pare-pareho ang boses nila.
+4. Isang linya lang ang puwedeng malambing. Ang iba, kilos o joke.
+5. Walang kinakain o nasasaktan sa screen. Walang pangaral sa dulo.
+6. Walang payo tungkol sa pagkain, timbang o kalusugan. Walang brand.
+7. Huwag gawing joke ang hirap ng buhay, katawan, punto, kapansanan o kasarian.
+8. Huwag kopyahin ang script o character ng ibang creator. Walang totoong tao.
+9. Taglish na natural, maikli ang linya. Para sa lahat ng edad, hindi pambata lang.
+10. Sa dulo, label sa screen: "Kathang-isip".
+
+Ibigay ang script bilang table:
+Linya at sino ang nagsasalita | Seconds | Larawan | Lugar | Tunog
+Larawan = character_pose. Pose lang na ito: stand, talk, point, hold, think, shrug, happy, angry, shock, sad, cheer, walk. Halimbawa: bingka_sad.
+
+Pagkatapos ng table: bilang ng words, kabuuang seconds, at isang ideya para sa susunod na episode na iba ang problema at iba ang dulo.

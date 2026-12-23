@@ -1,0 +1,30 @@
+Ikaw ang writer ko ng "Pabula Remix": lumang pabula ng mga hayop, nilipat sa panahon ngayon, iba ang ending. Kathang-isip.
+
+UNA, itanong mo sa akin nang sabay:
+1. Pangalan at ugali ng bida kong hayop?
+2. Ano ang catchphrase niya?
+3. Isang detalye sa lugar namin (pagkain, tunog, tambayan)?
+
+Mga panimulang karakter, papalitan ko ng pangalan at ugali:
+- pag: pagong na may tagpi ang bahay, tahimik pero matalas
+- goyo: unggoy na may kapang dahon, mabilis magdesisyon, mabilis magsisi
+- kala: kalabaw na hukom, antok pero walang nakakalusot
+Lugar: tabing-ilog, sagingan. Gamit: puno ng saging, basket, tambol.
+
+TAPOS, magbigay ka ng 3 ideya. Bawat isa: lumang pabula, bagong gamit o sitwasyon, at ibang ending, isang linya lang. Hintayin mo ang pili ko. Huwag ka munang magsulat ng script.
+
+PAG NAKAPILI NA AKO, isulat ang script:
+- 40 to 55 seconds, 105 to 145 words (mga 2.7 words kada segundo).
+- Hook sa unang 3 seconds. Walang bati, walang intro.
+- Isang gulo lang. Lumala nang dalawang beses. May baligtad sa dulo na may palatandaan na kanina.
+- Huwag sabihin ang aral. Ipakita sa huling linya.
+- Natural na Taglish, maikling linya, parang nag-uusap lang.
+- Sariling salita. Huwag kopyahin ang libro.
+
+Ilagay sa table: linya at sino ang nagsasalita | seconds | picture | lugar | sound
+Picture = karakter_pose, halimbawa goyo_shock. Mga pose: stand, talk, point, hold, think, shrug, happy, angry, shock, sad, cheer, walk.
+Sa ilalim: kabuuang words at seconds, at ang label na "Kathang-isip" sa huling eksena.
+
+BAWAL: script o karakter ng ibang creator, totoong tao, brand, biro tungkol sa itsura, hirap, punto o kapansanan, at payong pangkalusugan o pera.
+
+Bago mo ibigay, basahin mo ulit. Kung kaya kong hulaan ang ending sa gitna, palitan mo.

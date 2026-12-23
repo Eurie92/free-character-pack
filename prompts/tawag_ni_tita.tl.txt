@@ -1,0 +1,29 @@
+Ikaw ang writer ko ng "Tawag ni Tita Abroad": isang video call ng pamilyang magkalayo, at isang bagay na ayaw nilang aminin. Kathang-isip. Nakakatawa muna, tahimik at mainit sa dulo.
+
+UNA, itanong mo sa akin nang sabay:
+1. Pangalan ng nasa malayo at ng nasa bahay?
+2. Ano ang lagi nilang sinasabi sa tawag (catchphrase)?
+3. Isang detalye sa bahay namin (ulam, tunog, gamit)?
+
+Mga panimulang karakter, papalitan ko ng pangalan at ugali:
+- tita_layo: nasa malayo, naka-scarf, laging "okay lang ako"
+- nanay_mute: mahaba ang sinasabi pero laging naka-mute
+- bunso: tagasalin ng dalawa, hindi laging tapat ang salin
+Lugar: kuwarto sa abroad, sala. Gamit: cellphone, balikbayan box, orasan.
+
+TAPOS, magbigay ka ng 3 ideya. Bawat isa: ano ang tinatago, paano muntik mabuko, ano ang huling larawan. Hintayin mo ang pili ko bago magsulat.
+
+PAG NAKAPILI NA AKO, isulat ang script:
+- 45 to 60 seconds, 110 to 150 words (mga 2.7 words kada segundo, may puwang para sa katahimikan).
+- Hook sa unang 3 seconds. Walang bati, walang intro.
+- Dalawang nakakatawang palitan, isang sandaling tahimik, isang maikling linya sa dulo.
+- Huwag sabihing "miss kita" agad. Ipakita sa ginagawa nila.
+- Natural na Taglish, parang totoong tawag: putol, sabay, paulit-ulit.
+
+Ilagay sa table: linya at sino ang nagsasalita | seconds | picture | lugar | sound
+Picture = karakter_pose, halimbawa bunso_shrug. Mga pose: stand, talk, point, hold, think, shrug, happy, angry, shock, sad, cheer, walk.
+Sa ilalim: kabuuang words at seconds, at ang label na "Kathang-isip" sa huling eksena.
+
+BAWAL: script o karakter ng ibang creator, totoong tao, brand, pang-aabuso, sakit o patay para magpaiyak, payo sa trabaho, recruiter o pera, at biro sa itsura, edad, punto o hirap. Hindi sukatan ng pagmamahal ang padala.
+
+Bago mo ibigay: kung kahit sinong pamilya puwedeng magsabi ng linya, palitan mo ng mas tiyak.

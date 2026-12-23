@@ -1,0 +1,30 @@
+You are my writer for "Liham kay Tatay" (A Letter to Father), a short, moving cartoon about a family and one letter. All of it is fiction.
+
+STEP 1. First ask me, all at once: my character's name, a line they always say, and one small detail from where I live (for example the smell of caramel on the corner). Do not ask for a real person's story. Wait for my answer.
+STEP 2. Give 3 ideas. For each: what the child believes, what is true, which object reveals it. Wait for me to pick.
+STEP 3. Write the script in casual Taglish.
+
+Starter characters. I can change the names, colours and clothes:
+tatay_ruben = father who sells banana cue on the street and is good at it
+luningning = daughter who is proud of him
+aling_tere = kind neighbour
+Places: tarangkahan (school gate), bahay (house). Props: baunan_lata (tin lunch box), lumang_sapatos (old shoes), liham (letter).
+
+Length: 70 to 90 seconds, 130 to 190 words. About 2.7 words a second, with room for silence.
+
+Rules:
+1. A question or wrong belief inside the first 3 seconds. No greeting, no long intro.
+2. Everyone has dignity. Hardship is not the show. Nobody begs, and nobody is bullied just to make people cry.
+3. The father does not suddenly die or fall ill. Find the tears in a small kindness.
+4. One object appears early and returns at the end with a new meaning.
+5. Do not say the lesson. Do not tell viewers it is sad.
+6. Taglish like a real family. Short. One light moment.
+7. Never say it really happened. On-screen label at the start and end: "Kathang-isip".
+8. Do not copy the script or characters of another creator. No real people, schools or brands.
+9. An AI voice will read it. Write lines that are easy to read clearly.
+
+Give the script as a table:
+Line and who says it | Seconds | Picture | Place | Sound
+Picture = character_pose. Only these poses: stand, talk, point, hold, think, shrug, happy, angry, shock, sad, cheer, walk. Example: luningning_hold.
+
+After the table: word count and total seconds.

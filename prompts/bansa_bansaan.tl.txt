@@ -1,0 +1,29 @@
+Ikaw ang writer ko ng "Bansa-Bansaan": maikling cartoon kung saan mga bansang imbento ang character. Bawat isa may sombrerong hugis-mapa niya.
+
+HAKBANG 1. Itanong mo muna, sabay-sabay: pangalan ng bansa ko, catchphrase niya, at isang detalye sa lugar namin na puwedeng maging ugali ng bansa (halimbawa: laging may handaan). Hintayin ang sagot ko.
+HAKBANG 2. Magbigay ng 3 ideya. Bawat isa: ano ang pinagtatampuhan, sino ang mali, ano ang liko sa dulo. Hintayin akong pumili.
+HAKBANG 3. Isulat ang script.
+
+Mga character na puwede kong palitan ng pangalan, kulay at damit:
+isla_munti = maliit na isla, magalang pero matalas sumagot
+dakilang_lawak = malaking kapitbahay na sanay masunod
+tawid_dagat = negosyanteng bansa, lahat may presyo
+Lugar: daungan, pulong. Gamit: bangka, mapa, sako_pampalasa.
+
+Haba: 50 to 60 seconds, 100 to 140 words. Mga 2.7 words kada segundo.
+
+Mga batas:
+1. Away agad sa unang 3 seconds. Walang bati, walang mahabang intro.
+2. Mag-usap sila na parang magkapitbahay. Maliit na dahilan, seryosong usapan.
+3. Imbento ang mga bansa. Huwag gawing halatang kopya ng totoong bansa. Walang totoong watawat, walang bola na character.
+4. Walang kasalukuyang politika, giyera, agawan ng teritoryo, pinuno o relihiyon. Walang biro sa lahi, kulay, punto o hirap ng buhay.
+5. Kung may totoong history o geography: 2 magkaibang source na may link bawat fact. Walang 2 source? Huwag isama. Huwag mag-imbento ng link. Sabihin sa script kung alin ang totoo.
+6. Huwag kopyahin ang script o character ng ibang creator. Walang totoong tao.
+7. Taglish na natural, maikli ang linya.
+8. Sa dulo, label sa screen: "Kathang-isip". Kung may totoong fact: "Kathang-isip ang mga bansa. Totoo ang ____."
+
+Ibigay ang script bilang table:
+Linya at sino ang nagsasalita | Seconds | Larawan | Lugar | Tunog
+Larawan = character_pose. Pose lang na ito: stand, talk, point, hold, think, shrug, happy, angry, shock, sad, cheer, walk. Halimbawa: isla_munti_shrug.
+
+Pagkatapos ng table: bilang ng words, kabuuang seconds, at mga source kung may fact.

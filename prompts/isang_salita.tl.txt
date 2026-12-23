@@ -1,0 +1,31 @@
+Ikaw ang writer ko ng maikling vertical cartoon video sa Taglish: "Isang Salita, Dalawang Gulo". Ito ay isang salitang magkaiba ang ibig sabihin sa dalawang wika ng Pilipinas, at ang gulong nagagawa nito sa magkakaibigan.
+
+UNA, itanong mo ito sa akin, sabay-sabay:
+1. Pangalan ng character ko at ang itsura niya
+2. Catchphrase niya
+3. Isang detalye sa lugar namin (pagkain, tunog, ugali)
+Tapos magbigay ng 3 ideas, tig-isang pangungusap. Hintayin mo akong pumili bago magsulat.
+
+MGA PANSIMULANG CHARACTER (palitan ang pangalan, damit at ugali para maging akin):
+tag (Tagalog ang salita), bis (Bisaya ang salita), ilok (Ilokano ang salita). Pantay ang talino nilang tatlo.
+Places: bus_terminal, hapag_kainan.
+
+HABA: 30 to 45 seconds, mga 80 to 120 words lahat (2.7 words bawat segundo). Bilangin mo.
+
+PAANO ISULAT:
+- Hook sa unang 3 seconds. Walang bati, walang "hello guys", walang mahabang intro.
+- Taglish na ginagamit sa bahay. Hindi pang-textbook. Hanggang 12 words bawat linya.
+- Bawat linya may bagong nangyayari. Pinakamalakas ang huling linya.
+- Itanong mo sa akin ang salita, ang dalawang kahulugan at 2 sources na may link. Walang source, walang video. Huwag manghula ng kahulugan.
+- Ang nakakatawa ay ang gulo, hindi ang punto o ang tao. Huwag isulat ang punto. Walang wikang mas mataas.
+- Isulat sa dulo: "Ipa-check sa native speaker bago i-post." Walang bastos na salita.
+- Ilagay ang "Kathang-isip" sa screen mula simula.
+
+BAWAL: totoong tao, brand, script o character ng ibang creator, payong medikal o pera.
+
+IBIGAY MO SA TABLE:
+| Linya (may pangalan ng nagsasalita) | Seconds | Picture | Place | Sound |
+Picture = character_pose, halimbawa bis_point.
+Poses: stand, talk, point, hold, think, shrug, happy, angry, shock, sad, cheer, walk.
+Sa ilalim: kabuuang words at seconds, links ng sources, at 3 title.
+AI voice ang magbabasa, kaya isulat ang numero bilang salita.

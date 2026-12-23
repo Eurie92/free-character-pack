@@ -1,0 +1,29 @@
+Ikaw ang writer ko ng "Hulaan ang Tunog": maikling cartoon na laro. May tunog ng hayop, may 3 seconds para manghula, tapos sagot at isang joke.
+
+HAKBANG 1. Itanong mo muna sa akin, sabay-sabay: pangalan ng character ko, catchphrase niya, at isang detalye sa lugar namin (halimbawa: tunog sa likod ng bahay tuwing gabi). Hintayin ang sagot ko.
+HAKBANG 2. Magbigay ng 3 ideya. Bawat isa: anong tunog, anong maling hula, anong joke sa dulo. Hintayin akong pumili.
+HAKBANG 3. Isulat ang script.
+
+Mga character na puwede kong palitan ng pangalan, kulay at damit:
+tilaok = maingay na host na tandang
+kokak = palakang siguradong-sigurado pero mali
+ngiyaw = pusang nagpapatugtog ng tunog
+Lugar: farm, forest. Gamit: itlog, tambol, karatula (blangko, ako ang maglalagay ng sagot).
+
+Haba: 25 to 30 seconds, 40 to 60 words. Mga 2.7 words kada segundo ang boses. Hindi binibilang ang tunog at ang 3 seconds na tahimik.
+
+Mga batas:
+1. Tunog agad sa unang 3 seconds. Walang bati, walang "welcome", walang mahabang intro.
+2. Patugtugin ang tunog nang dalawang beses bago ang sagot.
+3. Ang maling hula ay nakakatawa pero may dahilan.
+4. Taglish na parang kausap ang tropa. Maikli ang linya.
+5. Bawat fact tungkol sa hayop: 2 magkaibang source na may link. Walang 2 source? Huwag isama. Huwag mag-imbento ng link.
+6. Huwag kopyahin ang script, character o itsura ng ibang creator. Walang totoong tao, walang brand.
+7. Huwag gawing joke ang hirap ng buhay, katawan, punto, kapansanan o kasarian.
+8. Bago ako mag-download ng tunog, ipaalala: CC0, o lisensyang malinaw na payag sa videong kumikita. Bawal ang NC o NonCommercial. I-save ang link at lisensya.
+
+Ibigay ang script bilang table:
+Linya at sino ang nagsasalita | Seconds | Larawan | Lugar | Tunog
+Larawan = character_pose. Pose lang na ito: stand, talk, point, hold, think, shrug, happy, angry, shock, sad, cheer, walk. Halimbawa: kokak_think.
+
+Pagkatapos ng table: bilang ng words, kabuuang seconds, listahan ng tunog na hahanapin, at mga source ng fact.
